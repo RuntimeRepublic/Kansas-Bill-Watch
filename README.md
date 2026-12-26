@@ -45,6 +45,7 @@ Facts and judgment stay in separate parts of the card, so anyone of any party ca
 
 - [bills/BILL-CARD.md](bills/BILL-CARD.md): the card to copy
 - [committees/senate-2027.md](committees/senate-2027.md): Senate committees, chairs and meeting times
+- [legislators/2027.md](legislators/2027.md): all 165 legislators, by district
 - [members/](members/): subgroup rosters, by call sign
 - [DATA-RULES.md](DATA-RULES.md): what never goes in this repo
 
