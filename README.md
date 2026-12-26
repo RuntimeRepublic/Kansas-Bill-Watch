@@ -6,7 +6,7 @@ For entertainment and educational purposes only. Not legal or tax advice. Inform
 
 Software will list the bills. People read them. The team reads deeply only where it matters.
 
-**Status, December 26, 2026:** setting up. No bills are tracked yet and every seat is open.
+**Status, December 26, 2026:** setting up. No bills are tracked yet. Tax Watch has its first watcher; the other subgroups are open.
 
 ## Subgroups
 

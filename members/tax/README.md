@@ -4,7 +4,7 @@
 
 **House committees:** to be added when the 2027 list is checked.
 
-**Seats filled:** 0 of 13
+**Seats filled:** 1 of 13
 
 ## Roster
 
