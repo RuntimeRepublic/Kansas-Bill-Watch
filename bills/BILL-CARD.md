@@ -61,6 +61,14 @@ Score each line **PASS**, **PARTIAL**, **FAIL**, **UNVERIFIED** or **N/A** (the 
 | Is there a remedy if it fails? | I1, I6 | | |
 | Was every step done in public? | J3, J13 | | |
 
+## Office answers
+
+Any office can answer, on the same terms ([Office Partners](https://github.com/RuntimeRepublic/Kansas-Bill-Watch/blob/main/OFFICE-PARTNERS.md)). Copy the office's words unchanged. These are the office's views, not ours.
+
+| Office | Date | Confirmed with the office? | Answer | Link |
+| --- | --- | --- | --- | --- |
+| | | | | |
+
 ## Second check
 
 - [ ] A second person opened the sources and agrees with Part A

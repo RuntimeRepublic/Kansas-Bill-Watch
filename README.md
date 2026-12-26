@@ -30,6 +30,7 @@ We show the gaps on purpose. A subgroup opens when someone volunteers. Each one 
 - **Watcher:** join one subgroup and own bills.
 - **Checker:** be the second person on someone else's work.
 - **Lead:** assign bills and post the Friday report.
+- **Office Partner:** an elected official's office. It can comment on any card, but it never scores bills.
 
 Everyone works online, on their own schedule. Joining a subgroup is by invitation from an active team member.
 
@@ -48,6 +49,7 @@ Facts and judgment stay in separate parts of the card, so anyone of any party ca
 - [committees/senate-2027.md](committees/senate-2027.md): Senate committees, chairs and meeting times
 - [legislators/2027.md](legislators/2027.md): all 165 legislators, by district
 - [members/](members/): subgroup rosters, by call sign
+- [OFFICE-PARTNERS.md](OFFICE-PARTNERS.md): how an elected official's office can comment
 - [DATA-RULES.md](DATA-RULES.md): what never goes in this repo
 
 ## Rules
