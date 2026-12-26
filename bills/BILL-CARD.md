@@ -1,4 +1,4 @@
-<!-- Copy this file to bills/2027/hb/HB0000.md or bills/2027/sb/SB0000.md, then open a pull request. -->
+<!-- Copy this file to bills/2027/hb/HB0000.md or bills/2027/sb/SB0000.md (resolutions: hcr/ or scr/), then open a pull request. -->
 
 For entertainment and educational purposes only. Not legal or tax advice. Information is valid only as of the date it was last checked and is not valid after that date.
 
@@ -9,6 +9,7 @@ For entertainment and educational purposes only. Not legal or tax advice. Inform
 - **Checker (call sign):**
 - **Last checked:** YYYY-MM-DD
 - **Version read:** (as introduced, as amended, conference report)
+- **Outcome so far:** (in committee, passed, failed, signed, vetoed)
 - **Official bill page:**
 
 ## Triage
@@ -32,8 +33,14 @@ Link every line to the official record. Write UNVERIFIED if you could not check 
 | Fiscal note: cost or savings | | |
 | Hearing dates | | |
 | Versions, with time posted | | |
-| Votes, with time of vote | | |
-| Did the subject change? (gut-and-go) | | |
+| Votes: yes, no, how many were needed, time | | |
+| Did the subject or the contents change late? (gut-and-go) | | |
+
+**What each version did** (add a line every time the text changes):
+
+| Version and date | What it would do | Source |
+| --- | --- | --- |
+| | | |
 
 **Plain summary:**
 
@@ -41,7 +48,7 @@ Link every line to the official record. Write UNVERIFIED if you could not check 
 
 This part is judgment. It uses the public [AGCL Control Documents](https://github.com/RuntimeRepublic/AGCL-Control-Documents). Read the rule before you score it.
 
-Score each line **PASS**, **PARTIAL**, **FAIL** or **UNVERIFIED**, and name the bill section.
+Score each line **PASS**, **PARTIAL**, **FAIL**, **UNVERIFIED** or **N/A** (the rule does not fit this bill), and name the bill section. Score the newest version. Then write the best answer from the other side in a sentence or two.
 
 | Question | Rules | Score | Bill section and reason |
 | --- | --- | --- | --- |
