@@ -8,7 +8,7 @@ For entertainment and educational purposes only. Not legal or tax advice. Inform
 
 **What is missing or UNVERIFIED:**
 
-- Every senator on the published list is a Republican. Democratic members still need to be added.
+- Every senator on the published list is a Republican. The nine Democratic senators are named in [legislators/2027.md](../legislators/2027.md), but their committee seats still need to be added.
 - Nobody has checked this against the [Legislature's own site](https://www.kslegislature.gov/) yet.
 - House committees are not here yet.
 
