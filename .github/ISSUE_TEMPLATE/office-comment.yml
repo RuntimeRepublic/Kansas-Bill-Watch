@@ -1,0 +1,70 @@
+name: Office comment
+description: For elected officials and their staff. Comment on a bill card.
+title: "Office comment: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For elected officials and their staff. Please read [Office Partners](https://github.com/RuntimeRepublic/Kansas-Bill-Watch/blob/main/OFFICE-PARTNERS.md) first.
+
+        **This comment is public.** Leave out constituents' names, addresses and personal details. It is marked not confirmed until we check with your office.
+  - type: input
+    id: office
+    attributes:
+      label: Office
+      description: The official's name and seat.
+      placeholder: "Sen. Jane Example, Senate District 99"
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Who is writing
+      options:
+        - The official
+        - Staff, on the official's behalf
+    validations:
+      required: true
+  - type: input
+    id: bill
+    attributes:
+      label: Bill
+      description: One bill per comment.
+      placeholder: "HB 2001"
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of comment
+      options:
+        - Correct a fact
+        - Answer our check
+        - Share a hearing date or a bill
+        - Ask the team to read a draft
+    validations:
+      required: true
+  - type: textarea
+    id: comment
+    attributes:
+      label: Your comment
+      description: We post this in full and never edit it.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official link
+      description: Needed if you are correcting a fact.
+      placeholder: "https://www.kslegislature.gov/..."
+    validations:
+      required: false
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Before you send
+      options:
+        - label: I am authorized to comment for this office.
+          required: true
+        - label: I understand this comment is public.
+          required: true
